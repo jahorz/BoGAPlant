@@ -180,7 +180,7 @@ def evaluate_spa(args_tuple):
             tx
             for tx, p in values.items()
             if (
-                p["score_per_aa"] < spa
+                p["score_per_aa"] <= spa
                 or
                 p["iAA"] < iaa
                 or

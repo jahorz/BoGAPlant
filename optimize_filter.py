@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-optimize_filter.py v1.0
+optimize_filter.py v1.1
 
 Find GeMoMa GAF filter thresholds by grid search.
 

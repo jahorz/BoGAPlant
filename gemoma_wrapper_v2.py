@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GeMoMa annotation wrapper, version 2.
+"""GeMoMa annotation wrapper, version 2.1.
 
 Version 1 is the bash wrapper; this Python script replaces it. Comments that say "as in v1"
 refer to the bash wrapper.
@@ -90,7 +90,7 @@ import sys
 # ========================================================================================
 # VERSION is written into every JSON record, so each annotation can be traced back to the
 # wrapper version that produced it.
-VERSION = "2.0"
+VERSION = "2.1"
 # Accessions: GCA_/GCF_ (NCBI) or PBB_ (additional set), nine digits, a dot and a version,
 # for example GCA_978657495.1.
 ACCESSION_RE = r"(?:GC[AF]|PBB)_\d{9}\.\d+"

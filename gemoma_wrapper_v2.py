@@ -702,6 +702,7 @@ class Run:
             parameters += ["s=own", f"i=R{i}", f"a={ref}.gff.gz", f"g={ref}.fna.gz"]
         parameters += [f"outdir={self.tmp}", "o=true", "p=true", "Extractor.r=true",
                        f"threads={self.args.threads}",
+                       f"GeMoMa.ru=true",
                        f"GAF.f=start=='{FIXED_FILTER['start']}' and stop=='{FIXED_FILTER['stop']}' "
                        f"and aa>={FIXED_FILTER['aa']}",
                        "AnnotationFinalizer.r=NO"]
